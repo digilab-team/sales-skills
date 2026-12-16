@@ -1,0 +1,54 @@
+{
+  "account-priority": {
+    "prompt": "One slot: a large company opened three emails; a smaller supported team requested a workflow demo yesterday. Both match the industry.",
+    "expect": "Prioritise the explicit request. Treat opens as weak signals and confirm ownership before recommending contact."
+  },
+  "account-brief": {
+    "prompt": "A trade article this week mentions a second office that the company opened two years ago. Prepare for a meeting about lead routing.",
+    "expect": "Do not congratulate them on a recent opening. Ask how enquiries are allocated across offices and whether anything has changed."
+  },
+  "outreach-draft": {
+    "prompt": "A buyer asked for an example of territory routing by email. Our product can assign by postcode. No case study is available.",
+    "expect": "Offer a postcode routing example and ask one question about exceptions. No invented results, false social proof or unrelated meeting pitch."
+  },
+  "discovery-call": {
+    "prompt": "We have 20 minutes with an operations lead who says handoffs are slow. No baseline is known.",
+    "expect": "Use a recent handoff to establish elapsed time and impact. Reserve time to agree a measurement task rather than assuming a demo is warranted."
+  },
+  "deal-evidence": {
+    "prompt": "Proposal requires a confirmed budget owner. Our contact likes the demo and asks for a quote but cannot identify who approves it.",
+    "expect": "Hold the stage. Record quote requested separately from budget approval and ask how the purchase will be authorised."
+  },
+  "stakeholder-map": {
+    "prompt": "The VP attended a demo. Operations arranged a pilot. Finance must approve but nobody from finance has been identified.",
+    "expect": "Do not assign signing power to the VP. Ask operations who evaluates cost and what format finance needs."
+  },
+  "demo-story": {
+    "prompt": "A ten-minute demo must show that an inbound lead gets an owner. Unmatched regions are a concern.",
+    "expect": "Include a known region and an unmapped one. Verify ownership in the record. Do not imply a fallback queue exists unless confirmed."
+  },
+  "meeting-recap": {
+    "prompt": "Buyer: “I might ask legal on Friday.” Rep: “I will send the DPA today.” Internal note: discount ceiling 8%. Meeting date missing.",
+    "expect": "Only the rep committed. Preserve “today” as unresolved without a meeting date. Keep the discount ceiling out of the buyer email."
+  },
+  "objection-review": {
+    "prompt": "“You’re twice the price.” The competitor quote covers two seats; our proposal covers ten. Other terms are unknown.",
+    "expect": "Ask which users and features are needed. Compare equivalent scope before discussing discounts. Do not assert the competitor is more expensive."
+  },
+  "business-case": {
+    "prompt": "100 tasks per month save 12 minutes each at 50% adoption. Time is valued at €30/hour. Fee €200/month and setup €600.",
+    "expect": "Ten hours of capacity worth €300 monthly, €100 net economic benefit and six-month economic payback. Cash savings remain unproven."
+  },
+  "mutual-close-plan": {
+    "prompt": "Legal takes five working days, security four in parallel. Onboarding takes three after both. Seven working days remain.",
+    "expect": "Critical path is eight working days, one day short. Propose a revised date or validated scope change, not a guaranteed on-time launch."
+  },
+  "pipeline-forecast": {
+    "prompt": "Target €100k, won €60k, open commit €15k and incremental upside €25k. The €15k deal appears twice with the same ID.",
+    "expect": "Count it once. Gap €40k, coverage 1×, commit scenario €75k, full upside €100k. If the €25k slips, the remaining maximum is €75k."
+  },
+  "win-loss-review": {
+    "prompt": "Four wins, two competitive losses, four no-decisions. Both sellers marked price but one buyer cited missing onboarding help.",
+    "expect": "Show 40% across all ten and 66.7% among six decisions. Preserve the disagreement and test onboarding clarity rather than recommending a blanket discount."
+  }
+}
